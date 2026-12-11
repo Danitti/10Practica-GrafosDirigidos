@@ -23,10 +23,11 @@ def orden_valido(ady: list[list], orden: list[int]):
     for i, tarea in enumerate(orden):
         posicion[tarea] = i
         
-        for tarea in range(len(ady)):
-            for sucesora in ady[tarea]:
-                if posicion[tarea] >= posicion[sucesora]:
-                    return False
+    
+    for tarea in range(len(ady)):
+        for sucesora in ady[tarea]:
+            if posicion[tarea] >= posicion[sucesora]:
+                return False
     
     return True
             
